@@ -6,6 +6,7 @@ hey
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shridharherwade/DSAProblem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/shridharherwade/DSAProblem/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -27,4 +28,8 @@ hey
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shridharherwade/DSAProblem/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shridharherwade/DSAProblem/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
