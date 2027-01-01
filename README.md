@@ -7,6 +7,7 @@ hey
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shridharherwade/DSAProblem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/shridharherwade/DSAProblem/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/shridharherwade/DSAProblem/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -15,6 +16,7 @@ hey
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/shridharherwade/DSAProblem/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/shridharherwade/DSAProblem/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
