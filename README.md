@@ -9,6 +9,7 @@ hey
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shridharherwade/DSAProblem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/shridharherwade/DSAProblem/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/shridharherwade/DSAProblem/tree/master/0268-missing-number) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/shridharherwade/DSAProblem/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Hash Table
 |  |
 | ------- |
